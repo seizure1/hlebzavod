@@ -1,0 +1,17 @@
+# Eclipse build output and workspace state
+/bin/
+/target/
+/.metadata/
+*.class
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+*.local.properties
+
+# Temporary files
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
